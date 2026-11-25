@@ -2,7 +2,7 @@
 
 # How to Create MapCircle Depends with Current Location
 
-This guide shows how to build a MapCircle that follows the user’s current location on HarmonyOS NEXT—including support for HUAWEI Watch 5. On launch, the app requests location permission, centers the camera on the device, and renders a configurable-radius circle to visualize proximity or geofenced areas. As the user moves, the circle and (optionally) the camera update in real time across phone and wearable form factors.
+This guide shows how to build a MapCircle that follows the user’s current location on HarmonyOS—including support for HUAWEI Watch 5. On launch, the app requests location permission, centers the camera on the device, and renders a configurable-radius circle to visualize proximity or geofenced areas. As the user moves, the circle and (optionally) the camera update in real time across phone and wearable form factors.
 
 # Preview
 
